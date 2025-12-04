@@ -100,7 +100,7 @@ export const Home: React.FC<Props> = ({courses, categories}) => {
               src={`${URLS.MAIN_URL}/assets/users/01.png`}
             />
             <text.H2 style={{lineHeight: 1.2, marginTop: 4}}>
-              Hello, Kristin
+              Hello, Bharat
             </text.H2>
           </div>
           <span

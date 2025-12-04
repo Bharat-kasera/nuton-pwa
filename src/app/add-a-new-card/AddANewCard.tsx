@@ -37,7 +37,7 @@ export const AddANewCard: React.FC = () => {
         <components.InputField
           label='Name'
           inputType='text'
-          placeholder='Kristin Watson'
+          placeholder='Bharat Kasera'
           containerStyle={{marginBottom: 10}}
         />
         <components.InputField

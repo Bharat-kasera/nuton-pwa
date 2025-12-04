@@ -175,7 +175,7 @@ export const Profile: React.FC = () => {
             </div>
           </Link>
 
-          <text.H2 style={{textAlign: 'center'}}>Kristin Watson</text.H2>
+          <text.H2 style={{textAlign: 'center'}}>Bharat Kasera</text.H2>
           <span
             style={{
               textAlign: 'center',
@@ -186,7 +186,7 @@ export const Profile: React.FC = () => {
               color: theme.colors.bodyTextColor,
             }}
           >
-            kristinwatson@mail.com
+            bharatkasera@mail.com
           </span>
         </section>
 

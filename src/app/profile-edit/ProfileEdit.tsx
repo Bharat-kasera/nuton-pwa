@@ -60,14 +60,14 @@ export const ProfileEdit: React.FC = () => {
           label='Name'
           type='text'
           inputType='username'
-          placeholder='Kristin Watson'
+          placeholder='Bharat Kasera'
           containerStyle={{marginBottom: 10}}
         />
         <components.InputField
           label='Email'
           type='email'
           inputType='email'
-          placeholder='kristinwatson@mail.com'
+          placeholder='bharatkasera@mail.com'
           containerStyle={{marginBottom: 10}}
         />
         <components.InputField
